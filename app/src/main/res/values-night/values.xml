@@ -1,0 +1,9 @@
+<resources>
+    <color name="paper">#26221C</color>
+    <color name="launcher_mark">#D9745D</color>
+    <color name="window">#1A1815</color>
+
+    <style name="Theme.App" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/window</item>
+    </style>
+</resources>

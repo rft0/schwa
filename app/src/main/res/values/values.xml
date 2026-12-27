@@ -1,0 +1,14 @@
+<resources>
+    <!-- The only place the app's name is written. -->
+    <string name="app_name" translatable="false">Schwa</string>
+    <!-- The same in every language on purpose. -->
+    <string name="source_code" translatable="false">Get %1$s Source Code</string>
+
+    <color name="paper">#F7F3EA</color>
+    <color name="launcher_mark">#B4523F</color>
+    <color name="window">#F7F3EA</color>
+
+    <style name="Theme.App" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window</item>
+    </style>
+</resources>

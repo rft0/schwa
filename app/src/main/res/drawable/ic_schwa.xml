@@ -1,0 +1,8 @@
+<!-- The letter schwa, drawn from Literata (SIL Open Font License) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path android:fillColor="#FF000000" android:strokeColor="#FF000000"
+        android:strokeWidth="0.5" android:strokeLineJoin="round"
+        android:pathData="M11.13,20.75Q9.46,20.75 8.09,20.06Q6.72,19.38 5.92,18.08Q5.11,16.79 5.11,14.96Q5.11,14.18 5.23,13.36Q5.34,12.54 5.57,11.75L15.81,11.75Q15.75,9.89 15.12,8.53Q14.5,7.18 13.36,6.42Q12.21,5.67 10.54,5.67Q8.91,5.67 7.78,6.32Q6.65,6.98 6.03,7.63L4.89,6.49Q5.8,5.25 7.45,4.25Q9.11,3.25 11.3,3.25Q13.88,3.25 15.61,4.39Q17.35,5.54 18.23,7.49Q19.11,9.43 19.11,11.82Q19.11,14.6 18.08,16.61Q17.05,18.62 15.25,19.69Q13.46,20.75 11.13,20.75ZM11.49,19.02Q13.06,19.02 13.96,18.2Q14.86,17.38 15.29,16.12Q15.71,14.86 15.81,13.59L8.29,13.59Q8.25,13.91 8.22,14.27Q8.19,14.63 8.19,15.09Q8.19,17.05 9.06,18.04Q9.92,19.02 11.49,19.02Z" />
+</vector>
