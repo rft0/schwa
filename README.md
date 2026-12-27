@@ -41,3 +41,7 @@ The bubble uses Android's accessibility service to see when a text box is open, 
 ## Credits
 
 Schwa is built with sherpa-onnx, ONNX Runtime, Silero VAD, Jetpack Compose, the Literata and Hanken Grotesk fonts, and Lucide icons. Their licences are in [`licenses`](licenses).
+
+## Licence
+
+Schwa's own code is under the [GNU General Public License v3.0](LICENSE). You can use, change and share it, but if you release a changed version, you have to share its code under the same licence. The projects listed under Credits keep their own licences.
